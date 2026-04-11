@@ -108,17 +108,20 @@ namespace CubeBlast
         private void FixedUpdate()
         {
             if (!_canMovePlayer) return;
-
-            _cubeBlastGameMode.ComboMultiplier = transform.position.y switch
+            
+            _cubeBlastGameMode.ComboMultiplier = playerGameObject.transform.position.y switch
             {
-                > 3f => 0,
-                > 2f => 1,
-                > 1f => 2,
-                > 0f => 3,
-                > -1f => 4,
-                > -2f => 5,
-                > -3f => 6,
-                > -4f => 7,
+                > 4f => 0,
+                > 3f => 1,
+                > 2f => 2,
+                > 1f => 3,
+                > 0f => 4,
+                > -1f => 5,
+                > -2f => 6,
+                > -3f => 7,
+                > -4f => 8,
+                > -5f => 9,
+                > -6f => 10,
                 _ => 0
             };
 

@@ -11,6 +11,8 @@ namespace CubeBlast
         {
             if (Instance is null) Instance = this;
             else Destroy(gameObject);
+
+            Application.targetFrameRate = 90;
         }
 
         public void OnGameQuit()
